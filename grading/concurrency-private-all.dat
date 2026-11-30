@@ -1,0 +1,42 @@
+0 isrefint.q 42
+1 parallel-subtract.q 42
+1 simpleconc.q -4
+1 parallel-products.q 7
+1 simplelock.q 13
+1 simplelock2.q 42
+1 simpleconc2.q 5
+1 simpleconc3.q 3
+1 concfact.q 6
+1 join-two-cells.q 42
+1 parallel-tree-total.q 42
+1 locked-transfer.q 8
+1 indep.q 37
+1 indep2.q 16
+1 indep3.q 12
+1 counter2.q 63
+1 drfcounter4.q 35
+1 sharedctr.q 7
+1 fibpar.q 9
+1 fibpar2.q 5
+1 fibpar3.q 7
+1 concsum.q 6
+1 concsum2.q 7
+1 concsum3.q 5
+1 concsum4.q 3
+1 conclist.q 5
+1 conclist2.q 8
+1 threecounters2.q 17
+1 arrival-barrier.q 42 # relies on concurrent execution
+1 exchange-values.q 8 # relies on concurrent execution
+1 alternating-digits.q 3 # relies on concurrent execution
+1 mailbox-sum.q 5 # relies on concurrent execution
+1 three-way-relay.q 42 # relies on concurrent execution
+1 pcc2.q 42 # relies on concurrent execution
+1 pcc3.q 42 # relies on concurrent execution
+1 pcc4.q 42 # relies on concurrent execution
+1 steps2.q 2 # relies on concurrent execution
+1 steps3.q 3 # relies on concurrent execution
+1 steps7.q 6 # relies on concurrent execution
+1 steps2.q 31 # relies on concurrent execution
+1 steps3.q 24 # relies on concurrent execution
+0 isrefint.q 42
